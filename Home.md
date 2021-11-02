@@ -14,6 +14,8 @@ Gerenciador de PNL: ferramenta capaz de gerenciar vários idiomas, as Entidades 
 40 idiomas suportados nativamente, 104 idiomas suportados com integração BERT
 Qualquer outra linguagem é suportada por meio de tokenização, até mesmo linguagens de fantasia
 
-Utilizamos também o 🕷Venom Bot🕸## 
+Ja não Utilizamos o 🕷Venom Bot🕸## 
 
 Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, media sending, sentence recognition based on artificial intelligence and all types of design architecture for WhatsApp.
+
+Trocamos a lib de integração com o whatsapp pra a wppconnect.
